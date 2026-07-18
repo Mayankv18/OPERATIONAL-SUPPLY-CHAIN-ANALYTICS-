@@ -1,15 +1,4 @@
-# OPERATIONAL-SUPPLY-CHAIN-ANALYTICS-# 📦 Supply Chain Performance Dashboard – Power BI Project
-**COMPANY**: CODTECH IT SOLUTIONS
-
-**NAME**: MAYANK VIJAYVARGIYA
-
-**INTERN ID**: CITS256
-
-**DOMAIN**: DATA ANALYTICS
-
-**DURATION**: 6 WEEKS
-
-**MENTOR**: NEELA SANTOSH KUMAR
+# 📦 Supply Chain Performance Dashboard – Power BI Project
 
 ## 📌 Project Overview
 
